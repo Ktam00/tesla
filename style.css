@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+header {
+    background-color: #c0392b;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    font-family:700px;
+}
+
+header p{
+    font-size: 0.95rem;
+    opacity: 0.9;;
+}
+
+main {
+    display: flex;
+    gap: 30px;
+    padding: 30px 40px;
+    align-items: flex-start;
+}
+
+section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+#seccion-formulario {
+    width: 350px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#section-tabla {
+    flex: 1;
+}
+
+h2{
+    font-size: 1rem;
+    color: #c0392b;
+    margin-bottom: 10px;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #555;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #c0392b;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+button:first-of-type {
+    background-color: #c0392b;
+    color: white;
+}
+
+button:first-of-type:hover {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:last-of-type {
+    background-color: #ecf0f1;
+    color: #555;
+}
+
+button:last-of-type:hover {
+    background-color: #dce1e2;
+}
+
+#mensaje {
+    font-size: 0.85rem;
+    padding: 8px 12px;
+    border-radius: 6px;
+    display: none;
+}
+
+#mensaje.error {
+    background-color: #fdecea;
+    color: #c0392b;
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #555;
+    font-weight: 600;
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 2px solid #eee;
+}
+
+td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+tr:hover {
+    background-color: #fafafa;
+}
+
+
+
+
+

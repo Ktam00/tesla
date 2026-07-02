@@ -1,0 +1,18 @@
+# TeslaSys Chile - Sistema de Soporte
+
+Aplicación web para registrar solicitudes de soporte técnico de los colaboradores de TeslaSys Chile.
+
+## Tecnologías utilizadas
+- HTML
+- CSS
+- JavaScript
+
+## Funcionalidades
+- Registro de solicitudes de soporte técnico
+- Validación de formulario
+- Visualización de solicitudes en tabla dinámica
+- Limpieza de formulario
+
+## Proyecto desarrollado para
+Evaluación Sumativa 2 - Desarrollo Frontend
+INACAP - 2026

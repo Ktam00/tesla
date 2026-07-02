@@ -1,0 +1,11 @@
+HERRAMIENTA UTILIZADA:
+Claude (Anthropic) - claude.ai
+
+PROMPT UTILIZADO:
+"Mejora visualmente este formulario HTML utilizando CSS moderno con colores 
+corporativos, diseño responsivo y efectos hover en los botones."
+
+RESULTADO APLICADO:
+Se incorporó diseño responsivo con flexbox, colores corporativos en rojo 
+(#c0392b), efecto hover en botones, estilos para mensajes de error y éxito,
+y sombras suaves en las secciones para mejorar la experiencia visual.
